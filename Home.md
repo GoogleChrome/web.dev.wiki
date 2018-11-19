@@ -1,5 +1,5 @@
 # web.dev
 
-- Contributing
-  - [[How to write a guide|How to write a guide]]
-  - [[How to write a codelab|How to write a codelab]]
+- [[Overview|Overview]]
+- [[How to write a guide|How to write a guide]]
+- [[How to write a codelab|How to write a codelab]]
