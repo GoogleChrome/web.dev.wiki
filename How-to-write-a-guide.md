@@ -1,5 +1,3 @@
-# How-to write a guide
-
 - [Overview](#overview)
 - [Authoring guidelines](#authoring-guidelines)
   * [Writing style](#writing-style)
