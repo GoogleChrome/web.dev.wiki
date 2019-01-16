@@ -39,7 +39,7 @@ That markdown file is where your guide lives, and the sub-directory gives it its
 ### Code
 - Use triple backticks for code blocks, and single backticks for inline code examples.
 - Key commands should follow this format: "Open the DevTools by pressing `CMD + OPTION + i` / `CTRL + SHIFT + i`."
-- Use `<pre class="prettyprint">` and escape HTML to make fancy code blocks:
+- If you want to use bold or strikethroughs within your code blocks use `<pre class="prettyprint">` and escape HTML:
 
 ```html
 <pre class="prettyprint">
