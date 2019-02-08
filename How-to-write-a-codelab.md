@@ -13,25 +13,16 @@ To create a codelab, add a markdown file to a content subdirectory and name it a
 
 ### Instructions
 
-- When you first mention a Glitch panel or button, put its name in bold, followed by a screenshot. You can use `<web-screenshot>` ([preview](https://glitch.com/edit/#!/web-screenshot)) to add the screenshot.
+- When you mention a Glitch panel or button, put its name in bold. Use markdown numbered lists when instructing the user to perform a series of actions.
 
 Example:
 ```markdown
-- Click the **Remix This** button to make the project editable.
-
-<web-screenshot type="remix"></web-screenshot> # Remember to close the element!
-
-- Click the **Status** button.
-
-<web-screenshot type="status"></web-screenshot>
-
-- Click the **Console** button.
-
-<web-screenshot type="console"></web-screenshot>
+1. Click the **Remix To Edit** button to make the project editable.
+1. Click the **Tools** button.
+1. Click the **Console** button.
 ```
 
-- Most codelabs should start with an instruction for the user to Click the **Remix This** button, followed by `<web-screenshot type="remix"></web-screenshot>`
-
+- Most codelabs should start with an instruction for the user to Click the **Remix To Edit** button.
 - Not everyone knows how to open the DevTools, so it can be helpful to give an instruction:
 
 ```markdown
