@@ -13,10 +13,14 @@ To create a codelab, add a markdown file to a content subdirectory and name it a
 
 ### Instructions
 
-- When you mention a Glitch panel or button, put its name in bold. Use markdown numbered lists when instructing the user to perform a series of actions.
+- When you mention a Glitch panel or button, put its name in bold. Use a markdown unordered list when instructing the user to perform a single action. Use a markdown ordered lists when instructing the user to perform a series of actions.
 
 Example:
 ```markdown
+# A single action.
+- Click the **Show Live** button to see your work!
+
+# A series of actions.
 1. Click the **Remix To Edit** button to make the project editable.
 1. Click the **Tools** button.
 1. Click the **Console** button.
@@ -28,3 +32,5 @@ Example:
 ```markdown
 Open DevTools by pressing `CMD + OPTION + i` / `CTRL + SHIFT + i`.
 ```
+
+- Because dependencies can get out of date and break the codelab, it's recommended that you **pin the dependencies in your package.json file** and never ask the user to run `npm install some-dependency-name` from the console.
