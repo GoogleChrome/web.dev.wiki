@@ -1,0 +1,1 @@
+- If you create a Glitch for either a guide or codelab, be sure to add it to [our team page](https://glitch.com/@webdev).
