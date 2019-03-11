@@ -51,3 +51,7 @@ That markdown file is where your guide lives, and the sub-directory gives it its
 
 ### Asides
 - Put notes in `<div class="aside note">`. We also support `.caution`, `.warning`, `.success`.
+
+## Working with Glitch
+
+See the guide on [[Working with Glitch]].
