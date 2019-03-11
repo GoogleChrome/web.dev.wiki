@@ -38,3 +38,7 @@ Open DevTools by pressing `CMD + OPTION + i` / `CTRL + SHIFT + i`.
 Because dependencies can get out of date and break the codelab, always add your dependencies to a `package.json` file, instead of asking the user to open the console and run `npm install <name-of-dependency>`.
 
 You can also ask the user to add a dependency to the `package.json` file themselves if you want to explicitly call it out. Any time the `package.json` file is edited, Glitch will automatically run `npm` again.
+
+## Working with Glitch
+
+See the guide on [[Working with Glitch]].
