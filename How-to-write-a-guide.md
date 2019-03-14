@@ -1,6 +1,7 @@
 - [Overview](#overview)
 - [Authoring guidelines](#authoring-guidelines)
   * [Writing style](#writing-style)
+  * [Tags](#tags)
   * [Images](#images)
   * [Code](#code)
   * [Asides](#asides)
@@ -23,6 +24,22 @@ That markdown file is where your guide lives, and the sub-directory gives it its
 ### Writing style
 
 - Use sentence case throughout, i.e. "Measure web performance", instead of "Measure Web Performance".
+
+### Tags
+
+- Think about the topic tags associated with your guide. You can add these to your YAML front matter:
+
+```
+---
+title: Avoid invisible text during font loading
+author: katiehempenius
+description: |
+  Fonts are often large files...
+tags:
+- Performance
+- Fonts
+---
+```
 
 ### Images
 - Images should be >735px if you want them to be 100% width. You do not need to worry about optimizing them. Before they go to production they will be optimized and have `srcsets` generated for their different sizes.
