@@ -1,6 +1,5 @@
 - [Overview](#overview)
 - [Authoring guidelines](#authoring-guidelines)
-  * [Writing style](#writing-style)
   * [Tags](#tags)
   * [Images](#images)
   * [Code](#code)
@@ -20,10 +19,6 @@ That markdown file is where your guide lives, and the sub-directory gives it its
 ```
 
 ## Authoring guidelines
-
-### Writing style
-
-- Use sentence case throughout, i.e. "Measure web performance", instead of "Measure Web Performance".
 
 ### Tags
 
