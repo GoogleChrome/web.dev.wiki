@@ -20,6 +20,17 @@ That markdown file is where your guide lives, and the sub-directory gives it its
 
 ## Authoring guidelines
 
+### Lighthouse audits
+
+If your guide teaches how to fix a Lighthouse audit, add the audit ID to your guide's YAML front matter:
+
+```
+web_lighthouse:
+  - uses-webp-images
+```
+
+This will ensure the guide gets properly associated with the audits on [the /measure page](https://web.dev/measure).
+
 ### Tags
 
 - Think about the topic tags associated with your guide. You can add these to your YAML front matter:
