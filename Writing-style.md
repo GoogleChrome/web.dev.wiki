@@ -3,7 +3,7 @@
 
 ## Style and usage
 
-- Use sentence case for titles and headings. For example: Check resource loading with the DevTools Network panel.
+- Use sentence case for titles and headings. For example: "Check resource loading with the DevTools Network panel."
 - Use imperative mood for titles and headings: "Configure caching behavior" not "Configuring caching behavior" or "Caching behavior configuration"
 - KB for kilobytes (not kb or Kb — b stands for bits).
 - Always add a space before units: 100 KB, 50 ms (this is now an SI standard).
