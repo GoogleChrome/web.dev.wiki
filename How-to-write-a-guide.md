@@ -38,15 +38,15 @@ tags:
 
 ### Images
 - Images should be >735px if you want them to be 100% width. You do not need to worry about optimizing them. Before they go to production they will be optimized and have `srcsets` generated for their different sizes.
-- Make sure your images have alt text!
 - Many images just use markdown but you can also use the Web Fundamentals approach of figure/figcaption:
 ```html
 <figure>
   <img src="/apps-script/images/alert.png"
-       alt="Alert dialog" class="screenshot">
-  <figcaption><b>Figure 1</b>: Alert dialog</figcaption>
+       alt="An alert window saying all of the user's data will be deleted." class="screenshot">
+  <figcaption><b>Figure 1</b>: DevTools Alert</figcaption>
 </figure>
 ```
+- Make sure your images have alt text!
 
 ### Code
 - Use triple backticks for code blocks, and single backticks for inline code examples.
