@@ -1,0 +1,21 @@
+## Storing images
+
+- Images that need to be referenced by CSS should live in the `src/images` directory.
+- Images that are used with `<img>` tags on the site's landing pages should go in the `src/site/content/en` directory. Even when we translate the site we'll redirect image requests to this directory.
+- Images that belong to posts should live in the `src/site/content/en/posts/<post-name>` directory.
+
+## Creating templates
+
+### Includes vs. macros
+
+[includes](https://mozilla.github.io/nunjucks/templating.html#include)
+have access to the global data objects created by eleventy's `_data` folder and
+have access to the scope of their including template.
+
+[macros](https://mozilla.github.io/nunjucks/templating.html#macro) define their
+own scope and must have all data passed in as arguments.
+
+Whenever possible, **use macros instead of includes**. Explicitly passing data
+to a function is preferred over relying on global state. This avoids situations
+where the global object is accidentally renamed without updating the dependent
+templates.
