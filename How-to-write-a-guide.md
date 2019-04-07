@@ -49,6 +49,8 @@ tags:
 
 ### Images
 - Images should be >735px if you want them to be 100% width. You do not need to worry about optimizing them. Before they go to production they will be optimized and have `srcsets` generated for their different sizes.
+- **Tip**: You can take a nice screenshot on macOS by pressing `CMD+SHIFT+4` and then holding `SPACE` to screenshot an entire window. Undock the DevTools for fancy shots like this:
+![A screenshot of the DevTools window with a nice transparent background.](https://user-images.githubusercontent.com/1066253/55676905-bd8b4000-5892-11e9-848f-07817ed6285b.png)
 - Many images just use markdown but you can also use the Web Fundamentals approach of figure/figcaption:
 ```html
 <figure>
