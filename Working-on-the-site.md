@@ -6,7 +6,12 @@ Important note: If you want to push and are tired of the linter yelling at you, 
 
 ## Storing images
 
-- Images that need to be referenced by CSS should live in the `src/images` directory.
+- Images that need to be referenced by CSS should live in the `src/images` directory. You'll need to refer to them using `../images` to make DevSite happy.
+
+```
+background-image: url('../images/foo/bar.svg');
+```
+
 - Images that are used with `<img>` tags on the site's landing pages should go in the `src/site/content/en` directory. Even when we translate the site we'll redirect image requests to this directory.
 - Images that belong to posts should live in the `src/site/content/en/posts/<post-name>` directory.
 
