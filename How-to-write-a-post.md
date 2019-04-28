@@ -97,6 +97,8 @@ Uh oh. **Be careful** with this. It could be dangerous!
 ```
 - Be sure to include a closing `{% endAside %}`
 
-## Working with Glitch
+### Tables
 
-See the guide on [[Working with Glitch]].
+Use tables sparingly, if at all. On mobile we just crop the right side of the table off and let the user do a horizontal scroll. In the future we may add more responsive table classes, but for now the recommendation is to keep tables as simple as possible.
+
+Be sure to wrap all tables in a `<div class="w-table-wrapper">` element. See the template post for examples.
