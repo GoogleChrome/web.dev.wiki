@@ -88,11 +88,11 @@ tags:
 
 ### Asides
 
-- Use the eleventy `{% Aside %}` shortcode for generating in-page notes.
+- Use the eleventy `{% Aside %}` shortcode for generating in-page notes. Use can use markdown inside of Asides.
 - Pass a type to the `Aside` to change its appearance. Note the type is a quoted string.
 ```
 {% Aside 'caution' %}
-Uh oh. Be careful with this. It could be dangerous!
+Uh oh. **Be careful** with this. It could be dangerous!
 {% endAside %}
 ```
 - Be sure to include a closing `{% endAside %}`
