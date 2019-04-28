@@ -94,7 +94,7 @@ tags:
 {% Aside 'caution' %}
 Uh oh. Be careful with this. It could be dangerous!
 {% endAside %}
-
+```
 - Be sure to include a closing `{% endAside %}`
 
 ## Working with Glitch
