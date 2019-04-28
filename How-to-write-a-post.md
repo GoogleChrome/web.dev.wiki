@@ -6,6 +6,7 @@
   * [Images](#images)
   * [Code](#code)
   * [Asides](#asides)
+  * [Tables](#tables)
 
 ## Overview
 
