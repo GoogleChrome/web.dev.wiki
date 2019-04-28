@@ -1,5 +1,7 @@
 - [Overview](#overview)
+- [Create a new post](#create-a-new-post)
 - [Authoring guidelines](#authoring-guidelines)
+  * [Hero images](#hero-images)
   * [Tags](#tags)
   * [Images](#images)
   * [Code](#code)
@@ -7,33 +9,39 @@
 
 ## Overview
 
-A guide is any written post or tutorial ([example](https://web.dev/fast/use-imagemin-to-compress-images)).
+Written docs, whether they live in the blog or as part of a learning path, are
+all "posts".
 
-All guides live in the `/content` directory and are organized by "learning paths".
-Every subfolder of a learning path should contain a single `index.md`.
-That markdown file is where your guide lives, and the sub-directory gives it its URL. For example:
+In web.dev v1, all new posts should start off in the blog. Even if the posts
+will eventually be added to a learning path, like "/fast".
 
-```
-/content/fast/avoid-invisible-text/index.md
-# Produces the URL: https://web.dev/fast/avoid-invisible-text
-```
+## Create a new post
+
+There is a template post you can use as a starter in `src/site/_drafts`.
+Copy this `_template` directory over to `src/site/content/blog` and rename it.
+The name you give the directory will also become the URL for your post.
+
+Use the `npm run dev` command to preview the post. There are a number of
+components that the template post shows off. Use these as much as possible
+to stylize your post and give it some visual punch. **Avoid walls of text** :)
 
 ## Authoring guidelines
 
-### Lighthouse audits
+### Hero images
 
-If your guide teaches how to fix a Lighthouse audit, add the audit ID to your guide's YAML front matter:
+A post should have a high quality hero image, sized at 1600px x 800px.
 
-```
-web_lighthouse:
-  - uses-webp-images
-```
+Take a look at [Stock photos that don't suck](https://medium.com/@dustin/stock-photos-that-dont-suck-62ae4bcbe01b)
+for a list of sites which offer public domain or creative commons images.
 
-This will ensure the guide gets properly associated with the audits on [the /measure page](https://web.dev/measure).
+Hero images look best when the point of interest is in the center of the image.
+However, if you need to adjust the image so it is top or bottom aligned you
+may use the `hero_position` YAML front matter property.
 
 ### Tags
 
-- Think about the topic tags associated with your guide. You can add these to your YAML front matter:
+- Think about the topic tags associated with your post. You can add these to
+  your YAML front matter:
 
 ```
 ---
@@ -42,40 +50,51 @@ author: katiehempenius
 description: |
   Fonts are often large files...
 tags:
-- Performance
-- Fonts
+- performance
+- fonts
 ---
 ```
 
 ### Images
-- Images should be >735px if you want them to be 100% width. You do not need to worry about optimizing them. Before they go to production they will be optimized and have `srcsets` generated for their different sizes.
-- **Tip**: You can take a nice screenshot on macOS by pressing `CMD+SHIFT+4` and then holding `SPACE` to screenshot an entire window. Undock the DevTools for fancy shots like this:
+
+- Images should be `800px` if you want them to be 100% width. You do not need to
+  worry about optimizing them. Before they go to production they will be
+  optimized and have `srcsets` generated for their different sizes.
+- Take a look at the various image classes in the example post, there a handful
+  of helper classes for floating and displaying screenshots.
+- **Tip**: You can take a nice screenshot on macOS by pressing `CMD+SHIFT+4` and
+  then holding `SPACE` to screenshot an entire window. Undock the DevTools for
+  fancy shots like this:
 ![A screenshot of the DevTools window with a nice transparent background.](https://user-images.githubusercontent.com/1066253/55676905-bd8b4000-5892-11e9-848f-07817ed6285b.png)
-- Many images just use markdown but you can also use the Web Fundamentals approach of figure/figcaption:
+- It's ok to just use markdown syntax to embed an image, but if you'd like to
+  give it a caption you can use the `figure` element:
 ```html
 <figure>
   <img src="/apps-script/images/alert.png"
        alt="An alert window saying all of the user's data will be deleted." class="screenshot">
-  <figcaption><b>Figure 1</b>: DevTools Alert</figcaption>
+  <figcaption><b>Figure 1</b>: Our new dialog in action.</figcaption>
 </figure>
 ```
-- Make sure your images have alt text!
+- Make sure your images have alt text! Alt text is different from `figcaption`
+  text. Alt text describes the content of an image to non-sighted users.
 
 ### Code
-- Use triple backticks for code blocks, and single backticks for inline code examples.
-- Key commands should follow this format: "Open the DevTools by pressing `CMD + OPTION + i` / `CTRL + SHIFT + i`."
-- If you want to use bold or strikethroughs within your code blocks use `<pre class="prettyprint">` and escape HTML:
 
-```html
-<pre class="prettyprint">
-<s>&lt;div&gt;I am old busted&lt;/div&gt;</s>
-<strong>&lt;div&gt;I am new hotness&lt;/div&gt;</strong>
-</pre>
-```
-- Use `<pre class="devsite-terminal devsite-click-to-copy">` to wrap terminal commands. This will insert a `$`.
+- Use triple backticks for code blocks, and single backticks for inline code examples.
+- Include the language name after the triple backticks to generate syntax highlighting.
+- Key commands should follow this format: "Open the DevTools by pressing `CMD + OPTION + i` / `CTRL + SHIFT + i`."
+- Code can be highlighted, or show additions/deletions by using slashes after
+  the language name. See the template post for examples.
 
 ### Asides
-- Put notes in `<div class="aside note">`. We also support `.caution`, `.warning`, `.success`.
+
+- Use the eleventy `{% Aside %}` shortcode for generating in-page notes.
+- Pass a type to the `Aside` to change its appearance. Note the type is a quoted string.
+```
+{% Aside 'caution' %}
+Uh oh. Be careful with this. It could be dangerous!
+{% endAside %}
+- Be sure to include a closing `{% endAside %}`
 
 ## Working with Glitch
 
