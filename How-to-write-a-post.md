@@ -37,7 +37,7 @@ for a list of sites which offer public domain or creative commons images.
 
 Hero images look best when the point of interest is in the center of the image.
 However, if you need to adjust the image so it is top or bottom aligned you
-may use the `hero_position` YAML front matter property.
+may use the `hero_position` YAML front matter property. See the template post for details.
 
 ### Tags
 
