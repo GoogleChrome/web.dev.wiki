@@ -19,7 +19,7 @@ will eventually be added to a learning path, like "/fast".
 ## Create a new post
 
 There is a template post you can use as a starter in `src/site/_drafts`.
-Copy this `_template` directory over to `src/site/content/blog` and rename it.
+Copy this `_template-post` directory over to `src/site/content/blog` and rename it.
 The name you give the directory will also become the URL for your post.
 
 Use the `npm run dev` command to preview the post. There are a number of
