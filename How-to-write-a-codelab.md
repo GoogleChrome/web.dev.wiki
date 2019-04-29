@@ -1,25 +1,23 @@
 ## Overview
 
-A codelab is a step-by-step coding exercise, paired with an embedded Glitch editor ([example](https://web.dev/codelab-remove-unused-code)).
+A codelab is a step-by-step coding exercise, paired with an embedded Glitch editor ([example](https://web.dev/codelab-remove-unused-code)). Currently all codelabs are associated with a post and must live inside of a learning path directory, like `src/site/content/en/fast`.
 
 ## Create a new codelab
 
-There is a template codelab you can use as a starter in src/site/_drafts. Copy this _template-codelab directory over to src/site/content/<YOUR_LEARNING_PATH> and rename it. The name you give the directory will also become the URL for your post.
+There is a template codelab you can use as a starter in src/site/_drafts. Copy this _template-codelab directory over to `src/site/content/en/<YOUR_LEARNING_PATH>` and rename it. The name you give the directory will also become the URL for your codelab.
 
 Codelabs always start with the `codelab-*` prefix. Example:
 
 ```
 secure/
 ├── codelab-same-origin-fetch/
-│   └── codelab-same-origin-fetch.md
+│   └── index.md
 ```
 
-Use the npm run dev command to preview the codelab. There are a number of components that the template post shows off. Use these as much as possible to stylize your post and give it some visual punch. Avoid walls of text :)
+Add the name of your Glitch to the codelab's `glitch` YAML field.
+Finally, add the slug for the referring post to your codelab's `related_post` field. This is a requirement for breadcrumbs to work.
 
-```
-/content/fast/avoid-invisible-text/codelab-avoid-invisible-text.md
-# Produces the URL: https://web.dev/fast/avoid-invisible-text/codelab-avoid-invisible-text
-```
+Use the `npm run dev` command to preview the codelab.
 
 ## Authoring guidelines
 
@@ -30,7 +28,8 @@ Use the npm run dev command to preview the codelab. There are a number of compon
 Example:
 ```markdown
 # A single action.
-- Click the **Show Live** button to see your work!
+- To preview the site, mouse over the editor, press the **App** button, then the
+  **Show** button.
 
 # A series of actions.
 1. Click the **Remix To Edit** button to make the project editable.
