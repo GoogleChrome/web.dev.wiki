@@ -1,8 +1,6 @@
 ## Overview
 
-A codelab is a step-by-step coding exercise, paired with an embedded Glitch editor ([example](https://web.dev/fast/use-imagemin-to-compress-images/codelab-imagemin-webpack)).
-
-To create a codelab, add a markdown file to a content subdirectory and name it anything other than `index.md`.
+A codelab is a step-by-step coding exercise, paired with an embedded Glitch editor ([example](https://web.dev/codelab-remove-unused-code)).
 
 ```
 /content/fast/avoid-invisible-text/codelab-avoid-invisible-text.md
