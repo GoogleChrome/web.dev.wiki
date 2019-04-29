@@ -1,13 +1,3 @@
-- [Overview](#overview)
-- [Create a new post](#create-a-new-post)
-- [Authoring guidelines](#authoring-guidelines)
-  * [Hero images](#hero-images)
-  * [Tags](#tags)
-  * [Images](#images)
-  * [Code](#code)
-  * [Asides](#asides)
-  * [Tables](#tables)
-
 ## Overview
 
 Written docs, whether they live in the blog or as part of a learning path, are
