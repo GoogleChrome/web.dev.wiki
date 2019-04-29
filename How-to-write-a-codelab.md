@@ -2,6 +2,20 @@
 
 A codelab is a step-by-step coding exercise, paired with an embedded Glitch editor ([example](https://web.dev/codelab-remove-unused-code)).
 
+## Create a new codelab
+
+There is a template codelab you can use as a starter in src/site/_drafts. Copy this _template-codelab directory over to src/site/content/<YOUR_LEARNING_PATH> and rename it. The name you give the directory will also become the URL for your post.
+
+Codelabs always start with the `codelab-*` prefix. Example:
+
+```
+secure/
+├── codelab-same-origin-fetch/
+│   └── codelab-same-origin-fetch.md
+```
+
+Use the npm run dev command to preview the codelab. There are a number of components that the template post shows off. Use these as much as possible to stylize your post and give it some visual punch. Avoid walls of text :)
+
 ```
 /content/fast/avoid-invisible-text/codelab-avoid-invisible-text.md
 # Produces the URL: https://web.dev/fast/avoid-invisible-text/codelab-avoid-invisible-text
