@@ -3,6 +3,7 @@
 
 ## Style and usage
 
+- Wrap lines at 80 characters. This makes diffing on GitHub easier.
 - Use sentence case for titles and headings. For example: "Check resource loading with the DevTools Network panel."
 - Use imperative mood for titles and headings: "Configure caching behavior" not "Configuring caching behavior" or "Caching behavior configuration"
 - KB for kilobytes (not kb or Kb — b stands for bits).
