@@ -11,7 +11,7 @@ will eventually be added to a learning path, like "/fast".
 _Note: You'll want to work against the `blog` branch of web.dev for these next steps. When we merge the blog into `master` we will remove this instruction._
 
 There is a template post you can use as a starter in `src/site/_drafts`.
-Copy this `_template-post` directory over to `src/site/content/blog` and rename it.
+Copy this `_template-post` directory over to `src/site/content/en/blog` and rename it.
 The name you give the directory will also become the URL for your post.
 
 Use the `npm run dev` command to preview the post. There are a number of
