@@ -105,3 +105,17 @@ Uh oh. **Be careful** with this. It could be dangerous!
 Use tables sparingly, if at all. On mobile we just crop the right side of the table off and let the user do a horizontal scroll. In the future we may add more responsive table classes, but for now the recommendation is to keep tables as simple as possible.
 
 Be sure to wrap all tables in a `<div class="w-table-wrapper">` element. See the template post for examples.
+
+## Working with drafts
+
+_This section is mostly meant for content reviewers._
+
+Unfortunately eleventy (our static site generator) does not support drafts, [yet](https://github.com/11ty/eleventy/issues/188#issuecomment-425907783).
+
+To work around this you can author your post as if it's about to be published, preview it, and then add:
+
+```
+permalink: false
+```
+
+To the post's YAML front matter when you submit your pull request. Adding `permalink: false` means the post will not generate a file when we build the entire site. Reviewers can toggle this flag on when they need to preview locally, though they'll have to remember to turn it off again before landing the post.
