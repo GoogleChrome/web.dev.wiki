@@ -21,6 +21,10 @@ to stylize your post and give it some visual punch. **Avoid walls of text** :)
 
 ## Authoring guidelines
 
+### Components
+
+Before starting, take a look at [the component sandbox](https://web-dev-staging.appspot.com/sandbox) to get a sense for which components can  be used in a post.
+
 ### Hero images
 
 A post should have a high quality hero image, sized at 1600px x 800px.
