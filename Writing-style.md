@@ -22,7 +22,6 @@
 ## Spelling and capitalisation
 
 - DevTools, Chrome DevTools (not 'the Chrome DevTools')
-- Wi-Fi
 - e-commerce
 - FFmpeg
 - Hypertext Markup Language
@@ -31,3 +30,5 @@
 - JPEG image, foo.jpg
 - npm
 - web
+- webpack
+- Wi-Fi
