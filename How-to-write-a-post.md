@@ -27,7 +27,7 @@ Before starting, take a look at [the component sandbox](https://web-dev-staging.
 
 ### Hero images
 
-A post should have a high quality hero image, sized at 1600px x 800px.
+A post should have a high quality hero image, sized at 1600px x 480px.
 
 Take a look at [Stock photos that don't suck](https://medium.com/@dustin/stock-photos-that-dont-suck-62ae4bcbe01b)
 for a list of sites which offer public domain or creative commons images.
