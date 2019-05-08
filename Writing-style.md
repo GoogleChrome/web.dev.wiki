@@ -26,9 +26,9 @@
 - Code examples should not omit accessibility concerns. Make sure images have `alt` text. Make sure form elements have labels. If you need to omit something, add a note explaining that the developer needs to be sure to include accessibility features and link to [our supporting accessibility docs](web.dev/accessible). E.g.
 
 ```
-"In a real web site this image tag should have an `alt` attribute for accessibility.
+In a real web site this image tag should have an `alt` attribute for accessibility.
 We've omitted it to keep the examples in this article as simple as possible.
-You can learn more about labeling images in [our guide to Labels and text alternatives](/labels-and-text-alternatives/)."
+You can learn more about labeling images in [our guide to Labels and text alternatives](/labels-and-text-alternatives/).
 ```
 
 - Take a look at [the 18F inclusive language style guide](https://content-guide.18f.gov/inclusive-language/) for a good primer on using inclusive language.
