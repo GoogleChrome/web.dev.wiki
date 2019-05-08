@@ -23,7 +23,12 @@
 
 - Where possible, follow the CSS Tricks guidance on [Words to Avoid in Educational Writing](https://css-tricks.com/words-avoid-educational-writing/).
 - Many of our readers are non-native English speakers, so certain cultural phrases and idioms may not be familiar to them or may not localize well. Whenever possible, try to write in clear, direct language.
-- Code examples should not omit accessibility concerns. Make sure images have `alt` text. Make sure form elements have labels. If you need to omit something, add a note explaining that the user needs to be sure to include accessibility features and link to [our supporting accessibility docs](web.dev/accessible).
+- Code examples should not omit accessibility concerns. Make sure images have `alt` text. Make sure form elements have labels. If you need to omit something, add a note explaining that the developer needs to be sure to include accessibility features and link to [our supporting accessibility docs](web.dev/accessible). E.g.
+
+```
+"In a real web site this image tag should have an `alt` attribute for accessibility. We've omitted it to keep the examples in this article as simple as possible."
+```
+
 - Take a look at [the 18F inclusive language style guide](https://content-guide.18f.gov/inclusive-language/) for a good primer on using inclusive language.
 
 ## Spelling and capitalisation
