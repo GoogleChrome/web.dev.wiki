@@ -76,6 +76,10 @@ tags:
 - Make sure your images have alt text! Alt text is different from `figcaption`
   text. Alt text describes the content of an image to non-sighted users.
 
+### Video
+
+- Take a look at [the Web Fundamentals guide to video](https://developers.google.com/web/resources/including-videos). We follow a similar process. Ping a member of the web.dev team to get access to the GCS bucket.
+
 ### Code
 
 - Use triple backticks for code blocks, and single backticks for inline code examples.
