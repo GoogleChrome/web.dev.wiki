@@ -12,7 +12,7 @@ There is a template post you can use as a starter in `src/site/_drafts`.
 Copy this `_template-post` directory over to `src/site/content/en/blog` and rename it.
 The name you give the directory will also become the URL for your post.
 
-- Be sure to include your author info in the [authors.json](https://github.com/GoogleChrome/web.dev/blob/master/src/site/_data/authors.json)
+- Be sure to include your author info in the [contributors.json](https://github.com/GoogleChrome/web.dev/blob/master/src/site/_data/contributors.json)
 - Be sure to include your author image in the [images directory](https://github.com/GoogleChrome/web.dev/tree/master/src/site/content/en/images/authors).
 
 Use the `npm run dev` command to preview the post. There are a number of
