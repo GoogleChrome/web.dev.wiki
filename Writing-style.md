@@ -23,7 +23,7 @@
 
 - Where possible, follow the CSS Tricks guidance on [Words to Avoid in Educational Writing](https://css-tricks.com/words-avoid-educational-writing/).
 - Many of our readers are non-native English speakers, so certain cultural phrases and idioms may not be familiar to them or may not localize well. Whenever possible, try to write in clear, direct language.
-- Code examples should not omit accessibility concerns. Make sure images have `alt` text. Make sure form elements have labels. If you need to omit something, add a note explaining that the developer needs to be sure to include accessibility features and link to [our supporting accessibility docs](web.dev/accessible). E.g.
+- Code examples should not omit accessibility concerns. Make sure images have `alt` text. Make sure form elements have labels. If you need to omit something, add a note explaining that the developer needs to be sure to include accessibility features and link to [our supporting accessibility docs](https://web.dev/accessible). E.g.
 
 ```
 In a real web site this image tag should have an `alt` attribute for accessibility.
