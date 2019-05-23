@@ -1,5 +1,17 @@
+- [Content style](#content-style)
 - [Style and usage](#style-and-usage)
+- [Accessibility and inclusion](#accessibility-and-inclusion)
 - [Spelling and capitalisation](#spelling-and-capitalisation)
+
+## Content Style
+
+**Guides and code labs should be concise.**
+
+We generally aim to keep each of these to ~1000 words or less. This short format often means that we can't discuss every aspect or feature of a technique - and that's perfectly okay. Instead, web.dev chooses to focus on the essential concepts required for a user to get started with a technique and apply it to their site. Afterwards, if a reader is interested in diving deeper, they can move on to resources outside of web.dev.
+
+**Guides and code labs should use well-known and well-established tooling.**
+
+Choosing tooling can be one of the most overwhelming and time consuming aspects of web development. We want users to feel confident and well-supported with the tooling they choose, so web.dev deliberately focuses on providing instructions for the most well-known and well-established tooling and libraries. The tooling mentioned on web.dev should not be considered an exhaustive listing of all available options.
 
 ## Style and usage
 
