@@ -6,6 +6,10 @@ all "posts".
 In web.dev v1, all new posts should start off in the blog. Even if the posts
 will eventually be added to a learning path, like "/fast".
 
+**Tip**: Even if you're planning to write a large number of posts that go into
+a learning path we recommend you ship your first blog post before writing all
+of the docs so you can get used to our writing style and format.
+
 ## Create a new post
 
 There is a template post you can use as a starter in `src/site/_drafts`.
