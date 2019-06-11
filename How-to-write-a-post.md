@@ -83,8 +83,9 @@ tags:
 ### Video
 
 - Take a look at [the Web Fundamentals guide to video](https://developers.google.com/web/resources/including-videos). We follow a similar process. Ping a member of the web.dev team to get access to the GCS bucket.
-
-_Note: I had some trouble getting the ffmpeg bash script in the linked docs to work. I found it easier to just do: `ffmpeg -i input.mp4 -c:v libx264 -preset veryslow output.mp4`. Ping surma@ for questions._
+- Settings:
+  - ffmpeg -i input.mp4 -c:v libx264 -preset veryslow output.mp4
+  - ffmpeg -i input.mp4 -c:v libvpx -crf 10 -b:v 1M -c:a libvorbis output.webm
 
 
 ### Code
