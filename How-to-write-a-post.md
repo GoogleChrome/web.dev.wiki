@@ -86,7 +86,7 @@ tags:
 - Settings:
   - ffmpeg -i input.mp4 -c:v libx264 -preset veryslow output.mp4
   - ffmpeg -i input.mp4 -c:v libvpx -crf 10 -b:v 1M -c:a libvorbis output.webm
-
+Also check out our guide on [converting gifs to video](https://web.dev/replace-gifs-with-videos/).
 
 ### Code
 
