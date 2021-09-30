@@ -1,5 +1,5 @@
 1. [[Deploying the site]]
 1. [[Localization]]
 1. [[Pullapprove]]
-1. [[Staging PRs]]
+1. [[Netlify]]
 1. [[Image CDN]]
