@@ -2,4 +2,4 @@
 1. [[Localization]]
 1. [[Pullapprove]]
 1. [[Netlify]]
-1. [[Image CDN]]
+1. [[Imgix]]
