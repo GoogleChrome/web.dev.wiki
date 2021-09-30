@@ -3,3 +3,6 @@
 1. [[Pullapprove]]
 1. [[Netlify]]
 1. [[Imgix]]
+1. [[Algolia]]
+1. [[Codepen]]
+1. [[Glitch]]
