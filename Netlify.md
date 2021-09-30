@@ -1,0 +1,1 @@
+We use Netlify to automatically stage our pull requests. Netlify has a GitHub App that has been added to our repo that enables this.
