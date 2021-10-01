@@ -1,7 +1,7 @@
 Percy is a screenshot diffing tool. We run it against key pages whenever someone sends in a PR to make sure that nothing broke.
 
 ## Percy failed, what now?
-Percy will fail the build if it sees that there is a visual change on the site. To approve the visual change, click the **Details** button next to the GitHub check (it should look like a purple hedgehog). It will open the percy dashboard ([screenshot](https://user-images.githubusercontent.com/1066253/135689183-6f441ce3-3962-4305-883a-ad50f46b4aa7.png)). Compare the changes. You can click on the image on the right to toggle visual diff mode on and off. If everything looks good, click the big green accept button in the top left.
+Percy will fail the build if it sees that there is a visual change on the site. To approve the visual change, click the **Details** button next to the GitHub check (it should look like a purple hedgehog). It will open the percy dashboard ([screenshot](https://user-images.githubusercontent.com/1066253/135689183-6f441ce3-3962-4305-883a-ad50f46b4aa7.png)). Compare the changes. You can click on the image on the right to toggle visual diff mode on and off. If everything looks good, click the big green **Approve build** button in the top left.
 
 ## GitHub Action
 We run Percy as a GitHub Action ([workflow](https://github.com/GoogleChrome/web.dev/blob/main/.github/workflows/percy-workflow.yml)). It runs when a PR is created/updated, and it also runs when a PR lands on master. It's important for Percy to run when a PR lands on master because that's when it updates the "golden" snapshots that it uses to compare against future PRs.
