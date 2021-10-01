@@ -1,4 +1,5 @@
-We have a CodePen Pro account ([profile](https://codepen.io/web-dot-dev)) that authors can use for embedded code examples. The login is in Valentine (search: 'web.dev codepen').
+We have a CodePen Pro account ([profile](https://codepen.io/web-dot-dev)) that authors can use for embedded code examples.
+The login is in Valentine (search: 'web.dev codepen').
 
 CodePen Pro lets you edit the code in the embed widget, which is a really nice feature. It's used a lot in the [Learn CSS](https://web.dev/learn/css/) course. In general, we recommend authors use CodePen instead of Glitch because it loads much faster. Folks should only use Glitch if they need to show an example that requires a server.
 
