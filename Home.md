@@ -4,5 +4,8 @@
 1. [[Netlify]]
 1. [[Imgix]]
 1. [[Algolia]]
+1. [[Percy]]
+1. [[Stalebot]]
+1. [[chrome-devrel-review-bot]]
 1. [[Codepen]]
 1. [[Glitch]]
