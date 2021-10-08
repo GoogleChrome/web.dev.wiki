@@ -21,5 +21,9 @@ There is a flag at the top of the App Script that puts it into `DEBUG` mode. Set
 
 To view the logs, hover over the icons on the left hand side and click **Executions**. You can click on any execution in the list to view all of its `console` logs.
 
+## GitHub API keys
+
+The script uses a GitHub API key to create GitHub issues when the form is submitted. We think this API key is the same one used by the [[chrome-devrel-review-bot]].
+
 
 [content-form]: https://docs.google.com/forms/d/e/1FAIpQLSc65CDClpUu7R2ECacLz3B1a6hOCWdFAk2vkWXIbZjzNSXq_Q/viewform?resourcekey=0-t3rJNkt5V2-iE2N42KhrhQ
