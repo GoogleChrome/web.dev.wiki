@@ -7,5 +7,6 @@
 1. [[Percy]]
 1. [[Stalebot]]
 1. [[chrome-devrel-review-bot]]
+1. [[content proposal form]]
 1. [[Codepen]]
 1. [[Glitch]]
