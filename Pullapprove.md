@@ -1,4 +1,4 @@
-[Pullapprove](https://www.pullapprove.com/) is a GitHub app that we pay for that let's us define owners for content areas. These owners can approve PRs which will then unlock the merge button.
+[Pullapprove](https://www.pullapprove.com/) is a GitHub app that we pay for that lets us define owners for content areas. These owners can approve PRs which will then unlock the merge button.
 
 ## Users and teams
 You can configure pullapprove to either use individuals or github teams for approvers. The magic of pullapprove is that you can also use a tilde (`~`) to silently mark a person or group as an approver. If someone is added to a pullapprove group in this way, then they can approve a PR, but they won't be automatically assigned as a reviewer in GitHub (which cuts down on email spam).
