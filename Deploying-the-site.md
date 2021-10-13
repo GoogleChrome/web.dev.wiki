@@ -9,6 +9,8 @@ The Cloud Build process is broken up into two tasks, `version-check` and `deploy
 Every hour at five past (`'5 * * * *'`), [`version-check`](https://github.com/GoogleChrome/web.dev/blob/main/.cloudbuild/version-check.yaml) runs [a node script](https://github.com/GoogleChrome/web.dev/blob/main/version-check.js) that compares the current (`HEAD` of `main`) commit SHA against the [commit SHA of the deployed site](https://web.dev/version).
 If the two SHAs are different, and there's no build already running, then this task will trigger the `deploy` task.
 
+⚠️ _Technically_, the site built is not reproducible as we depend on one source of external data: YouTube playlist data for the pages in /shows/. However, our site changes often enough (the `HEAD` of `main`) that this data will quickly show up anyway.
+
 ### `deploy`
 
 The [`deploy`](https://github.com/GoogleChrome/web.dev/blob/main/.cloudbuild/deploy.yaml) task builds a production version of the site to be deployed onto Firebase Hosting as well as updates the Algolia index of the site based on the new production build's content.
