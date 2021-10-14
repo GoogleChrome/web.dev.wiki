@@ -1,5 +1,8 @@
 We use [Firebase Hosting](https://firebase.google.com/products/hosting) to host the site as well as [Cloud Build](https://cloud.google.com/build) to automatically deploy the site.
 
+This page covers how we _deploy_ the site.
+See [[Builds]] for more about how we _build_ the site before deploy.
+
 ## Cloud Build
 
 The Cloud Build process is broken up into two tasks, `version-check` and `deploy`.
