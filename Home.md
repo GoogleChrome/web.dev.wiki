@@ -1,5 +1,6 @@
 1. [[Deploying the site]]
     * [[Builds]]
+    * [[CSP]]
 1. [[Localization]]
 1. [[Pullapprove]]
 1. [[Netlify]]
