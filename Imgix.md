@@ -8,9 +8,9 @@ Imgix calls the place where you host your images a **Source**.
 The source for both web.dev and developer.chrome.com is a GCS bucket called `web-dev-uploads` which is (confusingly) part of the `chrome-gcs-uploader` internal GCP project.
 It is configured in imgix in [the Sources tab](https://dashboard.imgix.com/sources).
 
-⚠️ Note that historically we _also_ had a `developer.chrome.com` bucket, but it was merged with `web-dev-uploads` in September 2021.
+We serve this content through Imgix at https://web-dev.imgix.net (as in, all our images end up under this subdomain).
 
-_TODO_: Michael & Sam - There are multiple sources listed in the tab. Both webdev and web-dev are receiving traffic. Which one(s) should we keep?
+⚠️ Note that historically we _also_ had a `developer.chrome.com` bucket served through a different domain, but it was merged with `web-dev-uploads` in September 2021.
 
 ## GCS Uploader
 
@@ -22,3 +22,8 @@ The GCS uploader is a portal to allow Googlers and allowed external users to upl
 ### Adding external users
 
 To add a non-Googler to the GCS uploader, add their email address to the list of [allowed users](https://github.com/GoogleChromeLabs/chrome-gcs-uploader/blob/main/functions/allowedusers).
+
+## Legacy Bucket
+
+There is a confusingly named "webdev.imgix.net" bucket which serves images _from https://web.dev_ (not from the uploader storage bucket), but optimized.
+We suspect this is not used in practice (October 2021) and only has about ~1k hits per day.
