@@ -1,6 +1,18 @@
 We have various things that are built as part of deploying the site.
 Primarily web.dev is based on [11ty](https://www.11ty.dev/), but it has various steps around that to correctly build.
 
+You can build a production build (one-off) with `npm run production`, or run a development server with `npm run dev`.
+
+## 11ty
+
+We take a reasonably standard approach to 11ty, with a large number of helper filters and shortcodes available to content authors.
+Its config file is in [the usual place](https://github.com/GoogleChrome/web.dev/blob/main/.eleventy.js).
+11ty can be run _on its own_ via `eleventy` and will build a static version of the site (but it won't have e.g. styles or JS available at all).
+
+### Media
+
+Media shortcodes like `{% Img %}` and `{% Video %}` are eventually provided by the [webdev-infra](https://github.com/GoogleChrome/webdev-infra) project.
+
 ## JavaScript bundle
 
 Every file under "src/lib" is code that is included on the front-end.
