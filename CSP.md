@@ -15,5 +15,4 @@ We set the CSP "strict-dynamic" keyword which allows external scripts included b
 [See MDN for more information](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/script-src#sources).
 
 These are scripts indicated by `pageScripts` in a page's front matter.
-
-Specficically this means that those `pageScripts` do not need to be hashed.
+Specifically, this means that those `pageScripts` do not need to be hashed.
