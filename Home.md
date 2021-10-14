@@ -1,9 +1,9 @@
 The web.dev wiki covers details about the site and how it's operated/deployed.
 If you're looking for content guidance, please check out https://web.dev/handbook.
 
-1. [[Deploying the site]]
-    * [[Builds]]
+1. [[Builds]]
     * [[CSP]]
+1. [[Deploying the site]]
 1. [[Localization]]
 1. [[Pullapprove]]
 1. [[Netlify]]
