@@ -1,7 +1,7 @@
-We have various things that are built as part of deploying the site.
+We have various targets that must be run to build the site.
 Primarily web.dev is based on [11ty](https://www.11ty.dev/), but it has various steps around that to correctly build.
 
-You can build a production build (one-off) with `npm run production`, or run a development server with `npm run dev`.
+You can build a whole production build (one-off) with `npm run production`, or run a development server with `npm run dev`.
 
 ## 11ty
 
