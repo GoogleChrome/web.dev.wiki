@@ -11,6 +11,8 @@ It is configured in imgix in [the Sources tab](https://dashboard.imgix.com/sourc
 We serve this content through Imgix at https://web-dev.imgix.net (as in, all our images end up under this subdomain).
 
 ⚠️ Note that historically we _also_ had a `developer.chrome.com` bucket served through a different domain, but it was merged with `web-dev-uploads` in September 2021.
+This means that images can be shared between both sites.
+Imgix no longer serves these images, so this note is just here for legacy reasons.
 
 ## GCS Uploader
 
