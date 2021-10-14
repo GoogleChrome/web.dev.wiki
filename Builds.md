@@ -13,7 +13,7 @@ Its config file is in [the usual place](https://github.com/GoogleChrome/web.dev/
 
 Media shortcodes like `{% Img %}` and `{% Video %}` are eventually provided by the [webdev-infra](https://github.com/GoogleChrome/webdev-infra) project.
 
-## JavaScript bundle
+## Client-Side JS
 
 Every file under "src/lib" is code that is included on the front-end.
 These files are written in ESM, as opposed to 11ty which is all in CJS (this requirement seems unlikely to change—11ty uses various hacks around CJS to work).
