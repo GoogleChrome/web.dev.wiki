@@ -7,7 +7,7 @@ You can build a production build (one-off) with `npm run production`, or run a d
 
 We take a reasonably standard approach to 11ty, with a large number of helper filters and shortcodes available to content authors.
 Its config file is in [the usual place](https://github.com/GoogleChrome/web.dev/blob/main/.eleventy.js).
-11ty can be run _on its own_ via `eleventy` and will build a static version of the site (but it won't have e.g. styles or JS available at all).
+11ty can be run _on its own_ via `eleventy` and will build a static version of the site (but it won't have e.g. styles or JS available at all, so you should run `npm run dev`).
 
 ### Media
 
