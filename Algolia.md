@@ -2,7 +2,7 @@ Algolia provides search services for our team.
 
 ## Indexing
 
-We have [an 11ty collection](https://github.com/GoogleChrome/web.dev/blob/main/src/site/_collections/pages.js that is called "pages" which eventually gets rendered to a helper JSON file at "pages.json" ([built here](https://github.com/GoogleChrome/web.dev/blob/main/src/site/content/pages.njk)).
+We have [an 11ty collection](https://github.com/GoogleChrome/web.dev/blob/main/src/site/_collections/pages.js) that is called "pages" which eventually gets rendered to a helper JSON file at "pages.json" ([built here](https://github.com/GoogleChrome/web.dev/blob/main/src/site/content/pages.njk)).
 
 After 11ty runs, we index based on that file as part of [deploy](https://github.com/GoogleChrome/web.dev/wiki/Deploying-the-site).
 The [script](https://github.com/GoogleChrome/web.dev/blob/main/algolia.js) which does that uses the generated file by:
