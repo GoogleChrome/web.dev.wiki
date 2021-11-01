@@ -15,3 +15,5 @@ If you're looking for content guidance, please check out https://web.dev/handboo
 1. [[content proposal form]]
 1. [[Codepen]]
 1. [[Glitch]]
+
+There are some Google-internal notes at go/web.dev, under Engineering.
