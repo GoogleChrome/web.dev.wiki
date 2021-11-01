@@ -38,7 +38,7 @@ To manually deploy the site you'll need to be a member of one of these Google te
 
 (You could also follow the manual steps above as yourself on a command line.)
 
-*NOTE: web.dev auto deploys every hour if there is a new commit in the `main` branch. Manual deploys should only occur when a build fails or if auto deploys are disabled, because it's likely your build will get clobbered.*
+*NOTE: web.dev auto deploys every hour if there is a new commit in the `main` branch. Manual deploys should only occur when a build fails or if auto deploys are disabled (you'll have to stop the Cloud Scheduler tasks), because it's likely your build will get clobbered.*
 
 ## Firebase
 
