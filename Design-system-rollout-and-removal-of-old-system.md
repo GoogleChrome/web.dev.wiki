@@ -1,4 +1,4 @@
-The [new design system](https://web.dev/design-system/)’s first phase is all but complete, but it is not yet fully rolled out. The [old system](https://github.com/GoogleChrome/web.dev/blob/main/src/styles/) continues to exist too, so this document should be useful as a reference for what needs to change and what measures are in place to allow the two systems to co-exist. 
+The [new design system](https://web.dev/design-system/)’s initial phase is all but complete, but it is not yet fully rolled out. The [old system](https://github.com/GoogleChrome/web.dev/blob/main/src/styles/) continues to exist too, so this document should be useful as a reference for what needs to change and what measures are in place to allow the two systems to co-exist. 
 
 ## New design system documentation 
 
@@ -17,13 +17,13 @@ There are a [few edge cases that have been accounted for](https://github.com/Goo
 - If you see a `w-` prefixed class in content, head over to [the handbook](https://web.dev/handbook/web-dev-components/) and see what its purpose is, what the new markup should be and change it
 - If you see a `w-` prefixed class in a code file:
 	1. Check to see if that file is being used by the old system 
-	2. If it isn't check the pattern library to find a newer alternative 
+	2. If it isn't check the [pattern library](https://web.dev/design-system/component/aside/) to find a newer alternative 
 	3. If that exists, refactor the component's markup to match the pattern
 	4. If not, you may need to add a new pattern which should be discussed with the team first
 
 ## Shortcodes and temporary design system detection system 
 
-In order for shortcakes to render both in the old system context and the new design system context, we had to get creative with their render logic.
+In order for shortcodes to render both in the old system context and the new design system context, we had to get creative with their render logic.
 
 A [helper](https://github.com/GoogleChrome/web.dev/blob/main/src/lib/utils/is-design-system-context.js) was created to detect if the current page was in the design system and if so, the new markup is rendered. Every instance of this has the same comment line, which signifies that all code after that can be deleted:
 
