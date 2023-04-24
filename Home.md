@@ -3,6 +3,7 @@ If you're looking for content guidance, please check out https://web.dev/handboo
 
 1. [[Builds]]
     * [[CSP]]
+1. [[Staging]]
 1. [[Deploying the site]]
 1. [[Localization]]
 1. [[Pullapprove]]
