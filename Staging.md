@@ -1,6 +1,10 @@
 To preview your content locally, follow the steps in [README](https://github.com/GoogleChrome/web.dev#readme).
 
-To preview your content on a staging firebase instance, run:
+To preview your content on a staging firebase instance, first login to Firebase with:
+
+`npx firebase login`
+
+Log into Firebase via the browser. Then run:
 
 `npm run stage`
 
